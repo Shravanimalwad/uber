@@ -62,3 +62,67 @@ body{background:#f5f5f5;color:#111}
 .toast{background:#111;color:#fff}
 footer{color:#777}footer b{color:#bbb}
 @media(hover:hover){.icon-button:hover,.more:hover{color:#000}}
+
+
+/* Refined Uber monochrome model palette */
+.three-model-note{color:#666}
+.model-dot{width:8px;height:8px;box-shadow:0 0 0 3px #eeeeee}
+.blue-dot{background:#111}
+.green-dot{background:#555}
+.yellow-dot{background:#999}
+.profile-model,.geo-model,.source-model{
+  background:linear-gradient(145deg,#fff 0%,#fcfcfc 58%,#f3f3f3 100%);
+  border:1px solid #dedede;
+  box-shadow:0 2px 5px rgba(0,0,0,.035),0 14px 30px rgba(0,0,0,.065),0 1px 0 #fff inset;
+}
+.profile-model:before,.geo-model:before,.source-model:before{
+  height:4px;
+  background:linear-gradient(90deg,#050505 0%,#3d3d3d 28%,#858585 66%,#d5d5d5 100%);
+  opacity:1;
+}
+.profile-model:hover,.geo-model:hover,.source-model:hover{
+  box-shadow:0 7px 13px rgba(0,0,0,.055),0 22px 44px rgba(0,0,0,.095),0 1px 0 #fff inset;
+}
+.people-grid{
+  background:radial-gradient(ellipse at 50% 100%,rgba(0,0,0,.075),transparent 67%);
+  border-bottom-color:#e6e6e6;
+}
+.person-column>b{color:#222}
+.person-column>span{color:#777}
+.person-count{color:#555;font-weight:600}
+.person-icon{filter:drop-shadow(5px 8px 5px rgba(0,0,0,.18))}
+.person-column:hover .person-icon{filter:drop-shadow(9px 13px 7px rgba(0,0,0,.23))}
+.profile-row{border-top-color:#ededed}
+.profile-header{background:#f5f5f5;color:#666}
+.profile-name,.profile-row>b{color:#252525}
+.profile-status,.ps-1,.ps-2,.ps-3,.ps-4{
+  background:#ededed;color:#222;border:1px solid #e1e1e1;
+}
+.ps-1{background:#e5e5e5;color:#111}
+.ps-2{background:#eeeeee;color:#333}
+.ps-3{background:#f3f3f3;color:#555}
+.ps-4{background:#fafafa;color:#666}
+.profile-name i{box-shadow:0 0 0 2px rgba(0,0,0,.055)}
+.geo-model .india-map{
+  filter:drop-shadow(8px 12px 5px rgba(0,0,0,.18)) drop-shadow(1px 2px 0 rgba(0,0,0,.12));
+}
+.geo-model .map-wrap:hover .india-map{
+  filter:drop-shadow(12px 17px 7px rgba(0,0,0,.2));
+}
+.geo-growth,.positive,.status-good{color:#222}
+.geo-growth svg{color:#111}
+.insight-icon,.insight-icon.green-bg{background:linear-gradient(145deg,#f8f8f8,#e8e8e8);color:#111;border:1px solid #e2e2e2}
+.status-good,.status-watch{background:#ededed;color:#222;border:1px solid #e2e2e2}
+.bar-legend span:nth-child(1) i{background:#111!important}
+.bar-legend span:nth-child(2) i{background:#777!important}
+.bar-legend span:nth-child(3) i{background:#c8c8c8!important}
+.source-model .stacked{
+  box-shadow:0 3px 0 #d8d8d8,0 7px 12px rgba(0,0,0,.10);
+}
+.source-model .stacked span{filter:none}
+.profile-model .profile-row:not(.profile-header):hover,
+.geo-model .table-row:not(.table-header):hover,
+.source-model .source-table .table-row:not(.table-header):hover{background:#f3f3f3}
+@media(prefers-reduced-motion:reduce){
+  .profile-model,.geo-model,.source-model,.person-icon,.india-map,.quality-row{transition:none!important}
+}
